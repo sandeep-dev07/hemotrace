@@ -1,0 +1,27 @@
+# HemoTrace project plan
+
+HemoTrace is a research and portfolio prototype. Its outputs are for demonstration and research only. See the [safety and privacy note](docs/SAFETY_AND_PRIVACY.md) for the project boundaries.
+
+## Phase 01
+
+Set up the repository, a pinned Windows Python 3.11 environment, data contracts, local artifact paths, and a health endpoint. Experimental screening defaults to disabled. Completion requires a clean bootstrap, passing unit tests, a successful HTTP check of `/health`, and verification of the plan and foundation commit on the GitHub origin.
+
+| Contract | Boundary |
+| --- | --- |
+| `FieldDetectionResult` | Nonnegative integer RBC, WBC, and platelet counts from a single microscope image field. |
+| `CBCRecord` | Unit-bearing measurements with a stated source. Haemoglobin in g/dL is required. Optional measurements remain unset when absent. |
+| `ResearchScreeningResult` | Stores input type, status, and research-only output. Evaluated outcomes require a CBC input and an explanation. Image-only input can record insufficient data. |
+| `DonorDemo` | Synthetic donor identifier, blood group, and demo area. The contract has no contact fields. |
+
+Field counts cannot be supplied to the CBC schema. There is no conversion from image field counts to volume-based CBC measurements. Missing haemoglobin is never filled from an image count.
+
+## Planned feature order
+
+1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.
+2. **Anaemia Screener.** Evaluate tabular models on eligible CBC research data and explain research predictions. Return insufficient data for image-only input. Keep experimental screening opt-in.
+3. **Report Explainer.** Extract lab measurements and units from eligible PDF examples, show report reference ranges when available, and submit verified measurements to the CBC input path.
+4. **Donor Matcher.** Demonstrate matching with synthetic records following a research flag. Obtain blood group and demo location as separate synthetic inputs. A screening result supplies neither donor eligibility nor an indication for transfusion.
+
+## Local development
+
+Use the instructions in the [README](README.md), the [artifact path conventions](artifacts/README.md), and the [dependency and data license inventory](docs/LICENSE_INVENTORY.md). Review the exact source and terms before adding any dataset, model, or new dependency.
