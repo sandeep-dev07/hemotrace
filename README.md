@@ -14,6 +14,10 @@ Run the [local image-field CLI](docs/FIELD_COUNTER.md) to generate JSON, CSV and
 
 Follow the [CBC dataset card](docs/CBC_DATASET.md) to reproduce the NHANES import, inspect missingness and input abstentions, and generate separate synthetic practice rows. The public data contain no verified anaemia outcomes.
 
+## Reproduce the offline CBC experiment
+
+The [experiment model card](docs/ANAEMIA_EXPERIMENT.md) covers the training command, validation selection, held-out results and limitations of a constructed haemoglobin target. The experiment accepts only the frozen public research splits. Clinical deployment is blocked.
+
 ## Windows setup
 
 Install 64-bit Python 3.11 and ensure `python --version` reports 3.11.x. In PowerShell at the repository root, run the bootstrap and tests. Internet access to PyPI is needed for package installation.

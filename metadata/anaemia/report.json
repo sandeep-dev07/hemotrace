@@ -1,0 +1,368 @@
+{
+  "artifact_sha256": "1345f974d9f56df1f5d104f8bf5534b316e6875e2c023567bfaaab9335d5be27",
+  "clinical_deployment": false,
+  "cohort": {
+    "test": {
+      "feature_means": {
+        "age_years": 32.567,
+        "mcv_fl": 86.68,
+        "platelets_thousand_per_ul": 259.07,
+        "rbc_million_per_ul": 4.874,
+        "wbc_thousand_per_ul": 7.446
+      },
+      "females": 141,
+      "missing_hb": 122,
+      "positives": 24,
+      "sha256": "5fbd7e2ac4d6bb36da34cf55f59d04ebaff92bf19dc039378d4e4436b9e8285f",
+      "status": {
+        "eligible": 284,
+        "insufficient_data": 24,
+        "out_of_scope": 947
+      }
+    },
+    "train": {
+      "feature_means": {
+        "age_years": 31.895,
+        "mcv_fl": 87.206,
+        "platelets_thousand_per_ul": 256.704,
+        "rbc_million_per_ul": 4.814,
+        "wbc_thousand_per_ul": 7.394
+      },
+      "females": 650,
+      "missing_hb": 587,
+      "positives": 102,
+      "sha256": "79b37db477b2a6ba4ffb8b07b56dbf873795618622a55570572432899939d1fb",
+      "status": {
+        "eligible": 1240,
+        "insufficient_data": 87,
+        "out_of_scope": 4529
+      }
+    },
+    "validation": {
+      "feature_means": {
+        "age_years": 32.461,
+        "mcv_fl": 87.71,
+        "platelets_thousand_per_ul": 253.658,
+        "rbc_million_per_ul": 4.792,
+        "wbc_thousand_per_ul": 7.536
+      },
+      "females": 143,
+      "missing_hb": 129,
+      "positives": 21,
+      "sha256": "33b99a325f4f85f2eb368a65fa3e1eb3886beac5a2839ade137c93ea87d39600",
+      "status": {
+        "eligible": 269,
+        "insufficient_data": 16,
+        "out_of_scope": 970
+      }
+    }
+  },
+  "comparison": {
+    "forest": {
+      "test": {
+        "auroc": 0.9669871794871795,
+        "average_precision": 0.8204932247405157,
+        "brier": 0.03436592200699226,
+        "confusion": [
+          [
+            254,
+            6
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "f1": 0.75,
+        "pr_auc": 0.8176025553349249,
+        "precision": 0.75,
+        "sensitivity": 0.75,
+        "specificity": 0.9769230769230769
+      },
+      "threshold": 0.46,
+      "train_oof_at_half": {
+        "auroc": 0.9695328922430132,
+        "average_precision": 0.8172364141740208,
+        "brier": 0.032926119160238784,
+        "confusion": [
+          [
+            1115,
+            23
+          ],
+          [
+            32,
+            70
+          ]
+        ],
+        "f1": 0.717948717948718,
+        "pr_auc": 0.8164614801597215,
+        "precision": 0.7526881720430108,
+        "sensitivity": 0.6862745098039216,
+        "specificity": 0.9797891036906854
+      },
+      "validation": {
+        "auroc": 0.9736943164362518,
+        "average_precision": 0.8230807526325733,
+        "brier": 0.031766392118972836,
+        "confusion": [
+          [
+            243,
+            5
+          ],
+          [
+            5,
+            16
+          ]
+        ],
+        "f1": 0.7619047619047619,
+        "pr_auc": 0.8196357916692761,
+        "precision": 0.7619047619047619,
+        "sensitivity": 0.7619047619047619,
+        "specificity": 0.9798387096774194
+      }
+    },
+    "logistic": {
+      "test": {
+        "auroc": 0.9902243589743589,
+        "average_precision": 0.9335389610389608,
+        "brier": 0.03174892161000509,
+        "confusion": [
+          [
+            258,
+            2
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "f1": 0.8181818181818182,
+        "pr_auc": 0.9325307924016656,
+        "precision": 0.9,
+        "sensitivity": 0.75,
+        "specificity": 0.9923076923076923
+      },
+      "threshold": 0.87,
+      "train_oof_at_half": {
+        "auroc": 0.9895671801233674,
+        "average_precision": 0.9252841058370009,
+        "brier": 0.04074658335443515,
+        "confusion": [
+          [
+            1070,
+            68
+          ],
+          [
+            3,
+            99
+          ]
+        ],
+        "f1": 0.7360594795539034,
+        "pr_auc": 0.9250047237525081,
+        "precision": 0.592814371257485,
+        "sensitivity": 0.9705882352941176,
+        "specificity": 0.9402460456942003
+      },
+      "validation": {
+        "auroc": 0.990399385560676,
+        "average_precision": 0.9152173697489194,
+        "brier": 0.03909060485179025,
+        "confusion": [
+          [
+            246,
+            2
+          ],
+          [
+            4,
+            17
+          ]
+        ],
+        "f1": 0.85,
+        "pr_auc": 0.9135056166852573,
+        "precision": 0.8947368421052632,
+        "sensitivity": 0.8095238095238095,
+        "specificity": 0.9919354838709677
+      }
+    },
+    "prior": {
+      "test": {
+        "auroc": 0.5,
+        "average_precision": 0.08450704225352113,
+        "brier": 0.07737065996394604,
+        "confusion": [
+          [
+            260,
+            0
+          ],
+          [
+            24,
+            0
+          ]
+        ],
+        "f1": 0.0,
+        "pr_auc": 0.5422535211267605,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      },
+      "threshold": 0.5,
+      "train_oof_at_half": {
+        "auroc": 0.4935904062855371,
+        "average_precision": 0.08130929791271346,
+        "brier": 0.07549387031737774,
+        "confusion": [
+          [
+            1138,
+            0
+          ],
+          [
+            102,
+            0
+          ]
+        ],
+        "f1": 0.0,
+        "pr_auc": 0.3513757115749525,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      },
+      "validation": {
+        "auroc": 0.5,
+        "average_precision": 0.07806691449814127,
+        "brier": 0.07199003709735446,
+        "confusion": [
+          [
+            248,
+            0
+          ],
+          [
+            21,
+            0
+          ]
+        ],
+        "f1": 0.0,
+        "pr_auc": 0.5390334572490706,
+        "precision": null,
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      }
+    }
+  },
+  "cutoff_g_dl": {
+    "female": 12.0,
+    "male": 13.0
+  },
+  "features": [
+    "age_years",
+    "mcv_fl",
+    "rbc_million_per_ul",
+    "wbc_thousand_per_ul",
+    "platelets_thousand_per_ul",
+    "gender"
+  ],
+  "packages": {
+    "joblib": "1.5.2",
+    "numpy": "1.26.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "python": "3.11.9",
+  "research_only": true,
+  "seed": 42,
+  "selected": "logistic",
+  "selected_test_bootstrap_95": {
+    "auroc": {
+      "bounds": [
+        0.9767040945165945,
+        0.9985576923076923
+      ],
+      "valid": 1000
+    },
+    "average_precision": {
+      "bounds": [
+        0.8522568032812597,
+        0.9864831232584466
+      ],
+      "valid": 1000
+    },
+    "brier": {
+      "bounds": [
+        0.018933150788194072,
+        0.046463019015818216
+      ],
+      "valid": 1000
+    },
+    "f1": {
+      "bounds": [
+        0.6842105263157895,
+        0.9286129568106313
+      ],
+      "valid": 1000
+    },
+    "pr_auc": {
+      "bounds": [
+        0.8470400965123236,
+        0.9859720336835099
+      ],
+      "valid": 1000
+    },
+    "precision": {
+      "bounds": [
+        0.75,
+        1.0
+      ],
+      "valid": 1000
+    },
+    "sensitivity": {
+      "bounds": [
+        0.5714285714285714,
+        0.9166666666666666
+      ],
+      "valid": 1000
+    },
+    "specificity": {
+      "bounds": [
+        0.9803921568627451,
+        1.0
+      ],
+      "valid": 1000
+    }
+  },
+  "selected_test_calibration": [
+    {
+      "mean_score": 6.250135346897905e-05,
+      "n": 57,
+      "observed_fraction": 0.0
+    },
+    {
+      "mean_score": 0.0010805951326915194,
+      "n": 57,
+      "observed_fraction": 0.0
+    },
+    {
+      "mean_score": 0.006616916605412529,
+      "n": 57,
+      "observed_fraction": 0.0
+    },
+    {
+      "mean_score": 0.0487127974678351,
+      "n": 57,
+      "observed_fraction": 0.0
+    },
+    {
+      "mean_score": 0.6195367298961071,
+      "n": 56,
+      "observed_fraction": 0.42857142857142855
+    }
+  ],
+  "selected_test_groups": {},
+  "separation": {
+    "overlap": 0,
+    "reconstructed_hashes_match": true,
+    "unique_groups": 8366
+  },
+  "target": "unadjusted Hb cutoff proxy",
+  "threshold": 0.87,
+  "version": "nhanes-hb-proxy-v1"
+}

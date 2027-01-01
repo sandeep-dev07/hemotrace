@@ -31,6 +31,10 @@ The [local field counter](docs/FIELD_COUNTER.md) checks image quality and model 
 
 The [CBC dataset card](docs/CBC_DATASET.md) covers the public NHANES import, conversion rules, participant-grouped splits and synthetic practice set. Preserve measurements and abstain when required context is missing. Independent anaemia and subtype evaluation requires a verified outcome source. Experimental screening remains disabled by default.
 
+## Phase 06
+
+The [offline experiment](docs/ANAEMIA_EXPERIMENT.md) compares a training-prior baseline, logistic regression and Random Forest on a constructed haemoglobin target. Selection uses validation only. The experiment has no clinical endpoint and does not accept user reports. Clinical deployment remains blocked pending independent outcome evidence and external validation.
+
 ## Feature order
 
 1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.

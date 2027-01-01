@@ -30,6 +30,10 @@ Versions are pinned in [requirements.txt](../requirements.txt). The list below r
 
 The [CBC pins](../requirements-cbc.txt) add NumPy and pandas (BSD-3-Clause), python-dateutil and tzdata. Retain the packages' bundled notices when redistributing dependencies.
 
+## Offline CBC experiment
+
+The [ML lock](../requirements-ml.txt) adds scikit-learn, SciPy, joblib and threadpoolctl (BSD-style licenses). The local fitted artifact uses the same NCHS statistical-use restrictions as the CBC import. Only aggregate experimental results are published.
+
 ## Detector environment
 
 The separate [training lock](../requirements-training.txt) records the CUDA environment. PyTorch and torchvision use BSD-style licenses. Ultralytics publishes its library under AGPL-3.0 and describes licensing terms for trained models. The repository tracks scripts, hashes and metrics. Before distributing weights or serving a model, review the applicable license, source availability and notice obligations for that use. [PyTorch license](https://github.com/pytorch/pytorch/blob/v2.1.2/LICENSE) · [torchvision license](https://github.com/pytorch/vision/blob/v0.16.2/LICENSE) · [Ultralytics license](https://github.com/ultralytics/ultralytics/blob/v8.3.161/LICENSE) · [Ultralytics licensing guidance](https://www.ultralytics.com/license)
