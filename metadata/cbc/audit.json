@@ -1,0 +1,96 @@
+{
+  "duplicates_removed": 0,
+  "groups": 8366,
+  "labels": null,
+  "practice": {
+    "abstained": 2,
+    "missing": {
+      "haemoglobin": 1,
+      "mch": 2,
+      "mchc": 2,
+      "mcv": 1,
+      "platelets": 2,
+      "rbc": 2,
+      "wbc": 2
+    },
+    "reasons": {
+      "missing_age_or_gender": 1,
+      "missing_haemoglobin": 1
+    },
+    "rows": 3,
+    "sha256": "6e1d21d5cf9aabd59ca47d35db5f30203089e4e9b587c4c0aea1a6d2b67f6c10",
+    "valid_measurements": 2
+  },
+  "seed": 42,
+  "source": "nhanes_2017_18",
+  "source_sha256": {
+    "CBC_J": "00f964098dc91272e415344554cbf1b627ecaeb2eda201518527446a7d81e742",
+    "DEMO_J": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+  },
+  "splits": {
+    "test": {
+      "abstained": 556,
+      "groups": 1255,
+      "missing": {
+        "haemoglobin": 122,
+        "mch": 122,
+        "mchc": 122,
+        "mcv": 122,
+        "platelets": 122,
+        "rbc": 122,
+        "wbc": 122
+      },
+      "reasons": {
+        "missing_haemoglobin": 122,
+        "pregnancy_context_unresolved": 487,
+        "trimester_unavailable": 6
+      },
+      "rows": 1255,
+      "sha256": "5fbd7e2ac4d6bb36da34cf55f59d04ebaff92bf19dc039378d4e4436b9e8285f",
+      "valid_measurements": 1133
+    },
+    "train": {
+      "abstained": 2634,
+      "groups": 5856,
+      "missing": {
+        "haemoglobin": 587,
+        "mch": 587,
+        "mchc": 587,
+        "mcv": 587,
+        "platelets": 587,
+        "rbc": 587,
+        "wbc": 587
+      },
+      "reasons": {
+        "missing_haemoglobin": 587,
+        "pregnancy_context_unresolved": 2270,
+        "trimester_unavailable": 41
+      },
+      "rows": 5856,
+      "sha256": "79b37db477b2a6ba4ffb8b07b56dbf873795618622a55570572432899939d1fb",
+      "valid_measurements": 5269
+    },
+    "validation": {
+      "abstained": 570,
+      "groups": 1255,
+      "missing": {
+        "haemoglobin": 129,
+        "mch": 129,
+        "mchc": 129,
+        "mcv": 129,
+        "platelets": 129,
+        "rbc": 129,
+        "wbc": 129
+      },
+      "reasons": {
+        "missing_haemoglobin": 129,
+        "outside_assay_limits:mcv": 1,
+        "pregnancy_context_unresolved": 494,
+        "trimester_unavailable": 8
+      },
+      "rows": 1255,
+      "sha256": "33b99a325f4f85f2eb368a65fa3e1eb3886beac5a2839ade137c93ea87d39600",
+      "valid_measurements": 1125
+    }
+  }
+}

@@ -27,6 +27,10 @@ Train YOLOv8n locally on the frozen BCCD training split, select a checkpoint on 
 
 The [local field counter](docs/FIELD_COUNTER.md) checks image quality and model identity, filters detections and exports an annotated field report. Counts stay scoped to the uploaded image. The manual comparison documents substantial RBC overcounting on three held-out examples.
 
+## Phase 05
+
+The [CBC dataset card](docs/CBC_DATASET.md) covers the public NHANES import, conversion rules, participant-grouped splits and synthetic practice set. Preserve measurements and abstain when required context is missing. Independent anaemia and subtype evaluation requires a verified outcome source. Experimental screening remains disabled by default.
+
 ## Feature order
 
 1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.

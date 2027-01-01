@@ -83,10 +83,11 @@ class CBCRecord(ResearchContract):
     """Lab-unit measurements with explicit research data provenance."""
 
     kind: Literal["cbc_measurements"] = "cbc_measurements"
-    source: Literal["synthetic", "lab_report"]
+    source: Literal["synthetic", "lab_report", "nhanes_2017_18"]
     haemoglobin_g_dl: PositiveMeasurement
     mcv_fl: PositiveMeasurement | None = None
     mch_pg: PositiveMeasurement | None = None
+    mchc_g_dl: PositiveMeasurement | None = None
     rbc_million_per_ul: Concentration | None = None
     wbc_thousand_per_ul: Concentration | None = None
     platelets_thousand_per_ul: Concentration | None = None

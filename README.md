@@ -10,6 +10,10 @@ HemoTrace includes a local health API, data contracts, and a research detector f
 
 Run the [local image-field CLI](docs/FIELD_COUNTER.md) to generate JSON, CSV and an annotated RGB image. The [model card](docs/MODEL_CARD.md) documents frequent RBC overcounts.
 
+## Audit public CBC measurements
+
+Follow the [CBC dataset card](docs/CBC_DATASET.md) to reproduce the NHANES import, inspect missingness and input abstentions, and generate separate synthetic practice rows. The public data contain no verified anaemia outcomes.
+
 ## Windows setup
 
 Install 64-bit Python 3.11 and ensure `python --version` reports 3.11.x. In PowerShell at the repository root, run the bootstrap and tests. Internet access to PyPI is needed for package installation.
