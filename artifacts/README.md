@@ -1,10 +1,12 @@
 # Local model artifacts
 
-Phase 01 reserves these repository-relative paths.
+The project uses these repository-relative paths.
 
 | Path | Intended use |
 | --- | --- |
-| `artifacts/cell_detector/best.pt` | Future blood smear object detector |
+| `artifacts/cell_detector/yolov8n.pt` | Official pretrained initialization |
+| `runs/detector/baseline/weights/` | Local validation winner and last checkpoint |
+| `artifacts/cell_detector/best.pt` | Local copy of the selected research detector |
 | `artifacts/anaemia_screener/model.joblib` | Future experimental CBC model |
 
-The artifact directories are created when needed. Phase 01 downloads and loads no models. Keep weights and serialized models local. Future phases should accept only artifacts with reviewed provenance.
+Keep weights and serialized models local. See the [training guide](../docs/DETECTOR_TRAINING.md) for the source and hash verification procedure.

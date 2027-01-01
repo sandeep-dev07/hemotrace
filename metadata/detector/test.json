@@ -1,0 +1,79 @@
+{
+  "checkpoint_sha256": "ecf0b29e9f09b0d53ad7d4952fefe5953b3926b5e0356e625775e1ce3a5bfe91",
+  "images": 54,
+  "seconds": 13.48,
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "match_iou": 0.5,
+  "mAP50": 0.9210704354845202,
+  "mAP50_95": 0.6512399072868591,
+  "classes": {
+    "RBC": {
+      "precision": 0.5129118432769367,
+      "recall": 0.8985959438377535,
+      "AP50": 0.901278247510687,
+      "AP50_95": 0.6704727344255443,
+      "count_MAE": 8.962962962962964
+    },
+    "WBC": {
+      "precision": 0.9636363636363636,
+      "recall": 1.0,
+      "AP50": 0.9942590051457977,
+      "AP50_95": 0.8217594220458336,
+      "count_MAE": 0.037037037037037035
+    },
+    "Platelets": {
+      "precision": 0.7166666666666667,
+      "recall": 0.9555555555555556,
+      "AP50": 0.867674053797076,
+      "AP50_95": 0.46148756538919944,
+      "count_MAE": 0.35185185185185186
+    }
+  },
+  "confusion": [
+    [
+      576,
+      0,
+      0,
+      65
+    ],
+    [
+      0,
+      53,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      43,
+      2
+    ],
+    [
+      547,
+      2,
+      17,
+      0
+    ]
+  ],
+  "axes": [
+    "RBC",
+    "WBC",
+    "Platelets",
+    "background"
+  ],
+  "examples": {
+    "RBC": {
+      "image": "BloodImage_00187",
+      "absolute_error": 19
+    },
+    "WBC": {
+      "image": "BloodImage_00171",
+      "absolute_error": 1
+    },
+    "Platelets": {
+      "image": "BloodImage_00298",
+      "absolute_error": 3
+    }
+  }
+}

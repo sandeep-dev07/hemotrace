@@ -23,4 +23,8 @@ Versions are pinned in [requirements.txt](../requirements.txt). The list below r
 | Public CBC datasets | Candidates for future screening research | No dataset selected. Verify source permissions, de-identification, and redistribution terms for the chosen version. |
 | PDF report examples | Future parsing fixtures | Use original synthetic reports or examples with documented permission and de-identification. |
 | Donor records | Future synthetic demo dataset | Use generated records only. Record how they were generated and the source of any inputs. |
-| Pretrained weights and trained models | Future model work | No weights or models included. Review the exact upstream terms and record training data provenance before use or distribution. |
+| YOLOv8n initialization and BCCD checkpoints | Local detector research | Keep weights local. Review the Ultralytics terms and dataset provenance before distribution. |
+
+## Detector environment
+
+The separate [training lock](../requirements-training.txt) records the CUDA environment. PyTorch and torchvision use BSD-style licenses. Ultralytics publishes its library under AGPL-3.0 and describes licensing terms for trained models. The repository tracks scripts, hashes and metrics. Before distributing weights or serving a model, review the applicable license, source availability and notice obligations for that use. [PyTorch license](https://github.com/pytorch/pytorch/blob/v2.1.2/LICENSE) · [torchvision license](https://github.com/pytorch/vision/blob/v0.16.2/LICENSE) · [Ultralytics license](https://github.com/ultralytics/ultralytics/blob/v8.3.161/LICENSE) · [Ultralytics licensing guidance](https://www.ultralytics.com/license)

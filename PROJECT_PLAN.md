@@ -19,7 +19,11 @@ Field counts cannot be supplied to the CBC schema. There is no conversion from i
 
 Prepare the original BCCD release for three-class detection. Validate and convert VOC annotations, deduplicate before splitting, and version the seed, manifests, reviewed exclusions, and hashes. Keep dataset assets, the audit report, and the annotated sample grids local. The [BCCD preparation guide](docs/BCCD_DATASET.md) records the source, repeatable commands, dataset checks, and observed distribution.
 
-## Planned feature order
+## Phase 03
+
+Train YOLOv8n locally on the frozen BCCD training split, select a checkpoint on validation, and evaluate it on held-out fields. Record the environment and weight hashes and retain checkpoints and qualitative examples locally. See the [training commands](docs/DETECTOR_TRAINING.md) and [model card](docs/MODEL_CARD.md).
+
+## Feature order
 
 1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.
 2. **Anaemia Screener.** Evaluate tabular models on eligible CBC research data and explain research predictions. Return insufficient data for image-only input. Keep experimental screening opt-in.

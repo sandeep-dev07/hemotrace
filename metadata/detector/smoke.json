@@ -1,0 +1,40 @@
+{
+  "device": {
+    "gpu": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+    "free_bytes": 3395498804,
+    "total_bytes": 4292345856,
+    "driver": "617.80",
+    "torch": "2.1.2+cu121",
+    "torchvision": "0.16.2+cu121",
+    "cuda": "12.1",
+    "ultralytics": "8.3.161"
+  },
+  "options": {
+    "epochs": 1,
+    "patience": 10,
+    "seed": 42,
+    "deterministic": true,
+    "imgsz": 640,
+    "batch": 4,
+    "workers": 0,
+    "device": 0,
+    "amp": false,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "save": true,
+    "val": true,
+    "plots": false,
+    "cache": false,
+    "close_mosaic": 0,
+    "verbose": false
+  },
+  "elapsed_seconds": 53.36,
+  "resumed": false,
+  "epochs_completed": 1,
+  "initial_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "dataset_receipt_sha256": "abd4a7ba81fde02309885bef710b702018db170349dae992dcaec00b8d6d76bc",
+  "checkpoints": {
+    "best.pt": "8c6adf5133d61ba19dd5a373ca3f23edac4704edfb960e2267cacf98351901e5",
+    "last.pt": "d9d55a84d308292703c764e096aa3511d9cb20c4f9d3a3123d844caedb85917e"
+  }
+}
