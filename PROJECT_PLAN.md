@@ -15,6 +15,10 @@ Set up the repository, a pinned Windows Python 3.11 environment, data contracts,
 
 Field counts cannot be supplied to the CBC schema. There is no conversion from image field counts to volume-based CBC measurements. Missing haemoglobin is never filled from an image count.
 
+## Phase 02
+
+Prepare the original BCCD release for three-class detection. Validate and convert VOC annotations, deduplicate before splitting, and version the seed, manifests, reviewed exclusions, and hashes. Keep dataset assets, the audit report, and the annotated sample grids local. The [BCCD preparation guide](docs/BCCD_DATASET.md) records the source, repeatable commands, dataset checks, and observed distribution.
+
 ## Planned feature order
 
 1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.

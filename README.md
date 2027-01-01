@@ -4,7 +4,7 @@ HemoTrace is a research and portfolio prototype for blood smear image analysis, 
 
 **Research use only. Do not use HemoTrace for diagnosis, treatment, transfusion decisions, or real donor recruitment.** Use synthetic or appropriately licensed and de-identified research data. See the [safety and privacy note](docs/SAFETY_AND_PRIVACY.md).
 
-Phase 01 provides the Python environment, data contracts, configuration, and a local health endpoint. The [project plan](PROJECT_PLAN.md) describes the proposed feature work.
+The foundation provides the Python environment, data contracts, configuration, and a local health endpoint. Phase 02 prepares a locally validated, three-class BCCD dataset for future detector training. See the [BCCD preparation guide](docs/BCCD_DATASET.md) and [project plan](PROJECT_PLAN.md).
 
 ## Windows setup
 
@@ -45,4 +45,5 @@ Invoke-RestMethod http://127.0.0.1:8000/health | ConvertTo-Json -Compress
 | `tests/` | Schema and health endpoint tests |
 | `scripts/` | Windows environment bootstrap |
 | `data/` and `artifacts/` | Conventions for local files |
+| `metadata/bccd/` | Versioned split manifests, dataset fingerprints, and reviewed exclusions |
 | `docs/` | Safety, privacy, and [license inventory](docs/LICENSE_INVENTORY.md) |

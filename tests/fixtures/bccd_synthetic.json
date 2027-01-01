@@ -1,0 +1,18 @@
+{
+  "width": 64,
+  "height": 48,
+  "image_seeds": {
+    "field_a": 11,
+    "field_b": 29,
+    "field_c": 47,
+    "field_d": 53,
+    "field_e": 73,
+    "field_f": 101
+  },
+  "boxes": [
+    ["RBC", 0, 0, 16, 12],
+    ["WBC", 22, 13, 49, 36],
+    ["Platelets", 58, 42, 64, 48]
+  ],
+  "shared_specimen": ["field_a", "field_b"]
+}

@@ -11,14 +11,15 @@ Versions are pinned in [requirements.txt](../requirements.txt). The list below r
 | BSD-2-Clause | Pygments |
 | Apache-2.0 OR BSD-2-Clause | packaging |
 | MPL-2.0 | certifi |
-| PSF-2.0 | typing-extensions |
+| MIT-CMU | Pillow |
+| PSF-2.0 | defusedxml, typing-extensions |
 
 ## Data and artifacts
 
-| Item | Phase 01 use | License and provenance status |
+| Item | Project use | License and provenance status |
 | --- | --- | --- |
-| Inline test fixtures | Original synthetic counts, CBC values, and demo donor entries | Created for this repository. No third-party dataset or patient record. |
-| BCCD (Blood Cell Count and Detection) | Candidate for future detector research | Review the original dataset and the exact exported version, including images, annotations, and redistribution terms, before use. |
+| Synthetic test fixtures | Original counts, CBC values, demo donor entries, and generated VOC/JPEG pairs | Created for this repository from synthetic inputs. |
+| BCCD (Blood Cell Count and Detection) | Phase 02 local detector dataset preparation | The pinned Shenggan release declares MIT. See the [source, notice, and handling policy](BCCD_DATASET.md#source-and-permitted-use). |
 | Public CBC datasets | Candidates for future screening research | No dataset selected. Verify source permissions, de-identification, and redistribution terms for the chosen version. |
 | PDF report examples | Future parsing fixtures | Use original synthetic reports or examples with documented permission and de-identification. |
 | Donor records | Future synthetic demo dataset | Use generated records only. Record how they were generated and the source of any inputs. |

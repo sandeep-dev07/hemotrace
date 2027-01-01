@@ -1,0 +1,29 @@
+{
+  "augmentation": "none",
+  "classes": [
+    "RBC",
+    "WBC",
+    "Platelets"
+  ],
+  "deduplicated_images": 1,
+  "group_split_target": {
+    "test": 0.15,
+    "train": 0.7,
+    "val": 0.15
+  },
+  "known_group_mappings": 0,
+  "manifest_sha256": {
+    "test": "02cedd52f1b783e76890ad6b8fe3abebb1e2ee2a91b59eedb64eb109e1c84443",
+    "train": "b672e3dacdc648a9240f77406724efe81b0e90dfd72620b6ec28f0d8d9419ae0",
+    "val": "4d759452ff509f26face9e70414ffaebf5b3cc856994ec3990420e2eab4325a0"
+  },
+  "perceptual_thresholds": {
+    "ahash": 8,
+    "dhash": 5
+  },
+  "reviewed_exclusions": 2,
+  "seed": 42,
+  "source_id": "d272fb14cdff6e473fafeeeba32aba5f560e9e43",
+  "source_pairs": 364,
+  "source_pairs_sha256": "bef1e20c24ce482c4d835df657eb2c2952476cce709a0af3d923c9aae73a1b89"
+}
