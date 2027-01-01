@@ -23,6 +23,10 @@ Prepare the original BCCD release for three-class detection. Validate and conver
 
 Train YOLOv8n locally on the frozen BCCD training split, select a checkpoint on validation, and evaluate it on held-out fields. Record the environment and weight hashes and retain checkpoints and qualitative examples locally. See the [training commands](docs/DETECTOR_TRAINING.md) and [model card](docs/MODEL_CARD.md).
 
+## Phase 04
+
+The [local field counter](docs/FIELD_COUNTER.md) checks image quality and model identity, filters detections and exports an annotated field report. Counts stay scoped to the uploaded image. The manual comparison documents substantial RBC overcounting on three held-out examples.
+
 ## Feature order
 
 1. **Blood Cell Counter.** Evaluate candidate object detectors on a reviewed blood smear dataset and return RBC, WBC, and platelet counts per image field.

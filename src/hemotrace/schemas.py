@@ -24,6 +24,61 @@ class FieldDetectionResult(ResearchContract):
     platelet_field_count: FieldCount
 
 
+class DetectorOptions(ResearchContract):
+    confidence: float = Field(default=0.25, gt=0, le=1)
+    iou: float = Field(default=0.7, gt=0, lt=1)
+    max_detections: int = Field(default=300, ge=1, le=1000)
+
+
+class CellDetection(ResearchContract):
+    label: Literal["RBC", "WBC", "Platelets"]
+    confidence: float = Field(ge=0, le=1)
+    xyxy: tuple[float, float, float, float]
+
+
+class FieldReport(ResearchContract):
+    label: Literal["cells detected in this image/field"] = "cells detected in this image/field"
+    source: Literal["local_image"] = "local_image"
+    image_sha256: str
+    width: int = Field(gt=0)
+    height: int = Field(gt=0)
+    model_version: str
+    checkpoint_sha256: str
+    options: DetectorOptions
+    status: Literal["counted", "uncertain"]
+    reasons: tuple[str, ...]
+    detections: tuple[CellDetection, ...]
+    counts: FieldDetectionResult | None
+    inference_ms: float | None = Field(ge=0)
+
+    @model_validator(mode="after")
+    def check_totals(self) -> Self:
+        if self.status == "uncertain":
+            if not self.reasons or self.detections or self.counts is not None:
+                raise ValueError("Uncertain fields require a reason and withheld counts.")
+            return self
+        if self.reasons or self.counts != field_counts(self.detections):
+            raise ValueError("Field totals must match the retained detections.")
+        if len(self.detections) > self.options.max_detections:
+            raise ValueError("Detection limit exceeded.")
+        for box in self.detections:
+            x0, y0, x1, y1 = box.xyxy
+            if not (0 <= x0 < x1 <= self.width and 0 <= y0 < y1 <= self.height):
+                raise ValueError("Invalid box geometry.")
+            if box.confidence < self.options.confidence:
+                raise ValueError("Detection below confidence threshold.")
+        return self
+
+
+def field_counts(boxes: tuple[CellDetection, ...]) -> FieldDetectionResult:
+    labels = [box.label for box in boxes]
+    return FieldDetectionResult(
+        rbc_field_count=labels.count("RBC"),
+        wbc_field_count=labels.count("WBC"),
+        platelet_field_count=labels.count("Platelets"),
+    )
+
+
 class CBCRecord(ResearchContract):
     """Lab-unit measurements with explicit research data provenance."""
 

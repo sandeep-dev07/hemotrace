@@ -6,6 +6,10 @@ HemoTrace is a research and portfolio prototype for blood smear image analysis, 
 
 HemoTrace includes a local health API, data contracts, and a research detector for three cell classes. Follow the [BCCD preparation guide](docs/BCCD_DATASET.md) and [CUDA training guide](docs/DETECTOR_TRAINING.md) to reproduce the detector. The [model card](docs/MODEL_CARD.md) reports its performance and limitations.
 
+## Count cells in an image
+
+Run the [local image-field CLI](docs/FIELD_COUNTER.md) to generate JSON, CSV and an annotated RGB image. The [model card](docs/MODEL_CARD.md) documents frequent RBC overcounts.
+
 ## Windows setup
 
 Install 64-bit Python 3.11 and ensure `python --version` reports 3.11.x. In PowerShell at the repository root, run the bootstrap and tests. Internet access to PyPI is needed for package installation.
